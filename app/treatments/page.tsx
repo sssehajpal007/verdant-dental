@@ -1,3 +1,16 @@
-import {BookingForm} from '@/components/booking-form'
-import {TreatmentsInteractive} from '@/components/treatments'
-export default function TreatmentsPage(){return <main><header className="container page-header"><span className="eyebrow">OUR TREATMENTS</span><h1>Care that moves<br/><em>with your life.</em></h1><p>From prevention to complete smile transformations, every treatment begins with a conversation and a clear plan.</p></header><section className="container section"><TreatmentsInteractive/></section><section className="container section"><div className="contact-layout"><BookingForm/><div className="contact-info"><span className="eyebrow">A SIMPLE NEXT STEP</span><h2>Let&apos;s find the right care for you.</h2><p>Share what is on your mind and our care team will call within 24 hours.</p></div></div></section></main>}
+import {TreatmentsExplorer} from '@/components/treatments-explorer'
+
+export default function TreatmentsPage(){
+  return (
+    <main className="treatments-page">
+      <header className="container page-header">
+        <span className="eyebrow">OUR TREATMENTS</span>
+        <h1>Modern dentistry, <em>tailored to you.</em></h1>
+        <p>Compare before-and-after results, preview each visit, and book with ease.</p>
+      </header>
+      <div className="container tx-shell">
+        <TreatmentsExplorer/>
+      </div>
+    </main>
+  )
+}

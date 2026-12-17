@@ -27,6 +27,13 @@ export function MotionBridge(){
       gsap.utils.toArray<HTMLElement>('.section-divider').forEach((divider)=>{
         gsap.from(divider,{opacity:0,scaleX:.96,duration:.5,ease:'power2.out',scrollTrigger:{trigger:divider,start:'top 88%',once:true}})
       })
+
+      gsap.utils.toArray<HTMLElement>('.service-grid').forEach((grid)=>{
+        const cards=grid.querySelectorAll('.treatment-card')
+        if(cards.length){
+          gsap.from(cards,{opacity:0,y:24,duration:.55,stagger:.08,ease:'power3.out',clearProps:'transform,opacity',scrollTrigger:{trigger:grid,start:'top 85%',once:true}})
+        }
+      })
     },document.body)
 
     ScrollTrigger.refresh()
