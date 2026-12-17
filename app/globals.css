@@ -34,6 +34,9 @@ html{scroll-behavior:auto}
 .hero-actions .button.light{overflow:hidden;isolation:isolate}
 .hero-actions .button.light:after{content:"";position:absolute;inset:-30%;z-index:-1;background:linear-gradient(110deg,transparent 38%,#ffffff55 50%,transparent 62%);transform:translateX(-120%) skewX(-18deg);transition:transform .55s cubic-bezier(.23,1,.32,1);pointer-events:none}
 .hero-actions .button.light:hover:after{transform:translateX(120%) skewX(-18deg)}
+.trust-item,.booking-card .button,.booking-card .booking-call-action,.treatment-card-action,.metric,.rating-summary .button.secondary,.nav-actions .button{position:relative;overflow:hidden;isolation:isolate}
+.trust-item:after,.booking-card .button:after,.booking-card .booking-call-action:after,.treatment-card-action:after,.metric:after,.rating-summary .button.secondary:after,.nav-actions .button:after{content:"";position:absolute;inset:-30%;z-index:1;background:linear-gradient(110deg,transparent 38%,#ffffff55 50%,transparent 62%);transform:translateX(-120%) skewX(-18deg);transition:transform .55s cubic-bezier(.23,1,.32,1);pointer-events:none}
+.trust-item:hover:after,.booking-card .button:hover:after,.booking-card .booking-call-action:hover:after,.treatment-card:hover .treatment-card-action:after,.treatment-card-action:hover:after,.metric:hover:after,.rating-summary .button.secondary:hover:after,.nav-actions .button:hover:after{transform:translateX(120%) skewX(-18deg)}
 .hero-actions .button.light svg{transition:transform .2s cubic-bezier(.23,1,.32,1)}
 .hero-actions a:hover .button.light svg{transform:translateX(3px)}
 .hero-copy>.trust-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
