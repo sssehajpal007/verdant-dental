@@ -428,10 +428,10 @@ body:has(.hero) .site-header:not(.nav){backdrop-filter:none !important}
 .faq-list details{border-bottom:1.5px solid #C8DABF}
 .site-footer .footer-bottom{border-top:2px solid #4E8153}
 @media (max-width:720px){
-  .timings-strip{padding:10px 0}
-  .timing-text{font-size:10px}
+  .timings-strip{padding:14px 0}
+  .timing-text{font-size:14px}
   .timing-item{padding-right:24px}
-  .timing-diamond{width:4px;height:4px;margin-left:24px}
+  .timing-diamond{width:6px;height:6px;margin-left:24px}
 }
 @media (prefers-reduced-motion:reduce){
   .timings-track{animation:none!important;transform:none!important}
