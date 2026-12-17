@@ -353,7 +353,7 @@ body:has(.hero) .site-header:not(.nav){backdrop-filter:none !important}
   overflow:hidden;
   background:#2F5135;
   color:#86B089;
-  padding:16px 0;
+  padding:11px 0;
 }
 .timings-accessible{
   position:absolute;
@@ -391,14 +391,14 @@ body:has(.hero) .site-header:not(.nav){backdrop-filter:none !important}
 .timing-text{
   font-family:var(--font-jakarta),sans-serif;
   color:#fff;
-  font-size:clamp(14px,2.1vw,32px);
+  font-size:clamp(10px,1.47vw,22px);
   font-weight:700;
   line-height:1.4;
   letter-spacing:.01em;
 }
 .timing-diamond{
-  width:7px;
-  height:7px;
+  width:5px;
+  height:5px;
   flex:none;
   margin-left:34px;
   transform:rotate(45deg);
@@ -428,10 +428,10 @@ body:has(.hero) .site-header:not(.nav){backdrop-filter:none !important}
 .faq-list details{border-bottom:1.5px solid #C8DABF}
 .site-footer .footer-bottom{border-top:2px solid #4E8153}
 @media (max-width:720px){
-  .timings-strip{padding:14px 0}
-  .timing-text{font-size:14px}
+  .timings-strip{padding:10px 0}
+  .timing-text{font-size:10px}
   .timing-item{padding-right:24px}
-  .timing-diamond{width:6px;height:6px;margin-left:24px}
+  .timing-diamond{width:4px;height:4px;margin-left:24px}
 }
 @media (prefers-reduced-motion:reduce){
   .timings-track{animation:none!important;transform:none!important}
