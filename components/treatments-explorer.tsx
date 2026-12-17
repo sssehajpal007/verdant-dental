@@ -12,7 +12,7 @@ interface PillBounds{
 }
 
 export function TreatmentsExplorer(){
-  const [activeIndex,setActiveIndex]=useState(1) // Default to Orthodontics
+  const [activeIndex,setActiveIndex]=useState(0) // Default to General Dentistry
   const [direction,setDirection]=useState<'down'|'up'>('down')
   const [ready,setReady]=useState(false)
   const [pillBounds,setPillBounds]=useState<PillBounds>({top:0,bottom:0})

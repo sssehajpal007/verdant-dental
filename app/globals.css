@@ -1218,3 +1218,42 @@ main.home-page>.faq-teaser.section .faq-list details{padding:16px 0}
     animation:none!important;
   }
 }
+
+/* ==========================================================================
+   /contact Header & Treatment-Linked Form Alignment
+   ========================================================================== */
+.contact-page .page-header{
+  padding:36px 0 22px;
+}
+.contact-page .page-header h1{
+  font-size:clamp(32px,4.1vw,56px);
+  margin:8px 0 10px;
+}
+.contact-page .page-header p{
+  max-width:none;
+  margin:0;
+  font-size:16.5px;
+  line-height:1.5;
+}
+@media (min-width:961px){
+  .contact-page .page-header h1,
+  .contact-page .page-header p{
+    white-space:nowrap;
+  }
+}
+@media (max-width:720px){
+  .contact-page .page-header{
+    padding:26px 0 18px;
+  }
+  .contact-page .page-header h1{
+    font-size:clamp(28px,7.5vw,38px);
+  }
+}
+.contact-page .contact-layout.section{
+  padding-top:12px;
+  padding-bottom:56px;
+  align-items:start;
+}
+.booking-card{
+  scroll-margin-top:108px;
+}
