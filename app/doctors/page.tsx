@@ -1,0 +1,5 @@
+import Image from 'next/image'
+import Link from 'next/link'
+import {Icon} from '@/components/icons'
+import {doctors} from '@/components/sections'
+export default function DoctorsPage(){return <main><header className="container page-header"><span className="eyebrow">THE PEOPLE BEHIND THE CARE</span><h1>A team you can<br/><em>trust completely.</em></h1><p>The best clinical experience feels personal. Meet the clinicians who bring expertise, patience and a little more calm to every appointment.</p></header><section className="container section doctor-grid">{doctors.map(([name,role,years,bio,image])=><article className="doctor-card" key={name}><Image src={image} alt={name} width={480} height={560}/><div><span className="eyebrow">{role}</span><h3>{name}</h3><p>{bio} Every plan is built around your comfort, goals and everyday life.</p><div className="doctor-meta"><span>{years}</span><Link href="/contact">Book with {name.split(' ')[1]} <Icon name="arrow" size={15}/></Link></div></div></article>)}</section><section className="container section quote"><p>“Healthcare should feel less like a transaction and more like someone being on your side.”</p></section></main>}
