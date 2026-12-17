@@ -522,11 +522,11 @@ main.home-page>.faq-teaser.section .faq-list details{padding:16px 0}
   .site-header .nav{position:relative}
   .site-header .menu{position:relative;z-index:2;display:grid;place-items:center;width:48px;height:48px;border:1px solid rgba(47,81,53,.22);border-radius:50%;background:rgba(242,246,236,.5);font-size:32px;line-height:1;font-weight:300}
   .site-header .nav-links{z-index:1;display:none;top:calc(100% + 10px);padding:10px;border-radius:18px;background:rgba(242,246,236,.96);backdrop-filter:blur(18px);box-shadow:0 18px 40px rgba(18,32,23,.18)}
-  .site-header .nav-links.open{display:grid;gap:4px}
+  .site-header .nav-links.open{display:grid!important;position:fixed;top:92px;left:16px;right:16px;z-index:100;gap:4px}
   .site-header .nav-links a{padding:13px 14px;border-radius:12px;font-size:16px}
   .site-header .nav-links a:active,.site-header .nav-links a:hover{background:#C8DABF}
   .hero-visual{height:360px}
-  .hero-visual img{object-position:70% 12%}
+  .hero-visual img{object-position:70% 18%}
   .hero-layout{padding-top:240px;gap:24px}
   .hero-copy{position:relative;z-index:1}
   .mobile-call-float{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:75;display:flex;align-items:center;gap:7px;min-height:58px;padding:4px 14px 4px 6px;border:1px solid #C8DABF;border-radius:999px;background:rgba(242,246,236,.96);color:#2F5135;box-shadow:0 12px 28px rgba(18,32,23,.22);font:700 12px/1 var(--font-jakarta),sans-serif;letter-spacing:.04em}
