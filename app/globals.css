@@ -1971,6 +1971,46 @@ main.home-page>.faq-teaser.section .faq-list details{padding:16px 0}
     white-space:nowrap;
   }
 }
+
+/* ==========================================================================
+   Footer Flat 2D Contact & Social Links
+   ========================================================================== */
+.footer-contact-list{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:10px;
+}
+.footer-grid .footer-contact-list .footer-contact-link{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin:0;
+  color:#C8DABF;
+  font-size:14px;
+  line-height:1.4;
+  transition:color 180ms ease,transform 180ms cubic-bezier(.23,1,.32,1);
+}
+.footer-grid .footer-contact-list .footer-contact-link svg{
+  flex:none;
+  color:#86B089;
+  transition:color 180ms ease;
+}
+.footer-grid .footer-contact-list .footer-contact-link:hover,
+.footer-grid .footer-contact-list .footer-contact-link:focus-visible{
+  color:#FFFFFF;
+  transform:translateX(2px);
+}
+.footer-grid .footer-contact-list .footer-contact-link:hover svg,
+.footer-grid .footer-contact-list .footer-contact-link:focus-visible svg{
+  color:#F2F6EC;
+}
+@media (prefers-reduced-motion:reduce){
+  .footer-grid .footer-contact-list .footer-contact-link{
+    transition:none!important;
+    transform:none!important;
+  }
+}
 .doctors-page .quote p em{
   font-style:normal;
   color:var(--accent-strong);

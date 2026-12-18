@@ -167,7 +167,7 @@ export const treatmentsData:TreatmentItem[]=[
     icon:'child',
     summary:'Warm, unhurried visits built around trust—combining kid-friendly explanations, protective fissure sealants, and gentle cleanings that build lifelong dental confidence.',
     duration:'30–40 minutes',
-    comfort:'Tell-show-do approach & calm, sensory-friendly pacing',
+    comfort:'Gentle tell-show-do approach',
     aftercare:'Fun brushing milestones & growth-tracking checkups',
     benefits:[
       'Prevents early cavities with painless fluoride & molar sealants',
