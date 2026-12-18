@@ -122,9 +122,13 @@ export function TreatmentsExplorer(){
           })}
         </div>
 
-        <div className="tx-sidebar-foot">
-          <small>Banjara Hills · Hyderabad</small>
-          <a href="tel:+919876543210">+91 98765 43210</a>
+        <div className="tx-sidebar-art">
+          <img
+            src="/images/treatments/DoctorPatient.png"
+            alt="Doctor and patient consultation"
+            width={1122}
+            height={789}
+          />
         </div>
 
         <div className="tx-white-rail" aria-hidden="true"/>

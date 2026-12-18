@@ -24,6 +24,17 @@ export function MotionBridge(){
         .from('.hero-form',{opacity:0,y:18,duration:.62},'-=.4')
         .from('.hero-copy>.trust-row .trust-item',{opacity:0,y:8,stagger:.06,duration:.4},'-=.22')
 
+      if(document.querySelector('.page-header')){
+        gsap.from('.page-header .eyebrow, .page-header h1, .page-header p',{
+          opacity:0,
+          y:10,
+          duration:.5,
+          stagger:.06,
+          ease:'power3.out',
+          clearProps:'transform,opacity',
+        })
+      }
+
       gsap.utils.toArray<HTMLElement>('.section-divider').forEach((divider)=>{
         gsap.from(divider,{opacity:0,scaleX:.96,duration:.5,ease:'power2.out',scrollTrigger:{trigger:divider,start:'top 88%',once:true}})
       })

@@ -1,6 +1,18 @@
-'use client'
-import {useState} from 'react'
-import Link from 'next/link'
-import {Icon} from '@/components/icons'
-const faqs=[['Booking','How soon can I get an appointment?','Most new patients are seen within 24–72 hours. Use the form and our care coordinator will call you.'],['Booking','Do you accept walk-ins?','For urgent pain or swelling, call us and we will make room for same-day triage whenever possible.'],['Treatments','Do you offer painless dentistry?','We use topical numbing, gentle techniques and clear explanations to keep treatment comfortable.'],['Treatments','How often should I have a checkup?','Every six months is a good rhythm for most people, with a personalised plan for your needs.'],['Payments','What payment options are available?','We accept cards and UPI. Our team explains costs before treatment.'],['Aftercare','What happens after treatment?','You leave with written guidance and a direct line to our team if a question comes up at home.']]
-export default function FAQsPage(){const[filter,setFilter]=useState('All');const cats=['All','Booking','Treatments','Payments','Aftercare'];const shown=filter==='All'?faqs:faqs.filter(f=>f[0]===filter);return <main><header className="container page-header"><span className="eyebrow">QUESTIONS, ANSWERED</span><h1>Clarity is part<br/><em>of great care.</em></h1><p>No question is too small. Browse the answers below or reach out to our care team directly.</p></header><section className="container section faq-page"><div className="faq-filters">{cats.map(c=><button className={filter===c?'active':''} key={c} onClick={()=>setFilter(c)}>{c}</button>)}</div><div className="faq-list">{shown.map(([cat,q,a])=><details key={q}><summary><small>{cat}</small>{q}<span>+</span></summary><p>{a}</p></details>)}</div><div className="bottom-cta"><div><span className="eyebrow">STILL CURIOUS?</span><h2>We&apos;re here to help.</h2></div><Link href="/contact"><span className="button">Talk to our team <Icon name="arrow" size={16}/></span></Link></div></section></main>}
+import {loadFaqsFromFile} from '@/data/faqs'
+import {FaqsExplorer} from '@/components/faqs-explorer'
+
+export default function FAQsPage(){
+  const {topics,emergency}=loadFaqsFromFile()
+  return (
+    <main className="faqs-page">
+      <header className="container page-header">
+        <span className="eyebrow">QUESTIONS, ANSWERED</span>
+        <h1>Clarity is part <em>of great care.</em></h1>
+        <p>No question is too small. Browse the answers below or reach out to our care team directly.</p>
+      </header>
+      <div className="container tx-shell">
+        <FaqsExplorer topics={topics} emergency={emergency}/>
+      </div>
+    </main>
+  )
+}
